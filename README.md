@@ -92,7 +92,7 @@ Built using HTML and CSS.
 ### 📚 More Projects Coming Soon...
 Always learning and creating.
 >>> Here is a announcement for a new app💻:
-The app about which which I was going to launch is going to finally launch today 🎉
+The app which I was going to launch is going to finally launch today 🎉
 
 ---
 
