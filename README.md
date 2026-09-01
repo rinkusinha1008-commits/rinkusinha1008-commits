@@ -92,7 +92,7 @@ Built using HTML and CSS.
 ### 📚 More Projects Coming Soon...
 Always learning and creating.
 >>> Here is a announcement for a new app💻:
-I am going to creat a new repo📑 of my new🆕 app made with kivy.It will be a suspense😳 that what kind of app it will be but I am atleast gonna give you the hint💡 {It is an upgrade of one of my repo but it will be there with all new interface} stay with me for further updates***/ (comming soon...)
+The app about which which I was going to launch is going to finally launch today 🎉
 
 ---
 
